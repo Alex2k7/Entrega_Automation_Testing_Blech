@@ -1,0 +1,10 @@
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.o
+.ipynb_checkpoints
+
+# Archivos de reportes y logs
+report.html
+*.log
+logs/
